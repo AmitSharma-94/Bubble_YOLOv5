@@ -81,18 +81,17 @@ The experiment deploys Python 3.8.10 and torch 1.9.0+cu102 deep learning framewo
 ![alt text](image-3.png)
 The ascertained results showed that the pre-trained models performed slightly better than the models trained from scratch for all three configurations of YOLOv5s, YOLOv5m, and YOLOv5x with the difference of metrics between 1.5-3%. Therefore, it is better to use the pre-trained model configurations, as transfer learning is faster and more efficient although bubbles were not part of the training data in the COCO dataset.
 
-| Model           | Best Epoch | Time (hours) | Layers | Parameters | GFLOPs | 
+|            |  |  |  |  | G | 
 |-----------------| ------------- |
-| YOLOv5s-seg.pt  | Content Cell  |
-| YOLOv5m-seg.pt  | Content Cell  |
+|   | Content Cell  |
+|   | Content Cell  |
 | YOLOv5x-seg.pt  |
 
-| Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 |
+| Model | Best Epoch | Time (hours) | Layers | Parameters | GFLOPs |
 |---|---|---|---|---|---|
-| Cell 1-1 | Cell 1-2 | Cell 1-3 | Cell 1-4 | Cell 1-5 | Cell 1-6 |
-| Cell 2-1 | Cell 2-2 | Cell 2-3 | Cell 2-4 | Cell 2-5 | Cell 2-6 |
-| Cell 3-1 | Cell 3-2 | Cell 3-3 | Cell 3-4 | Cell 3-5 | Cell 3-6 |
-| Cell 4-1 | Cell 4-2 | Cell 4-3 | Cell 4-4 | Cell 4-5 | Cell 4-6 |
+| YOLOv5s-seg.pt | Cell 1-2 | Cell 1-3 | Cell 1-4 | Cell 1-5 | Cell 1-6 |
+| YOLOv5m-seg.pt | Cell 2-2 | Cell 2-3 | Cell 2-4 | Cell 2-5 | Cell 2-6 |
+| YOLOv5x-seg.pt | Cell 3-2 | Cell 3-3 | Cell 3-4 | Cell 3-5 | Cell 3-6 |
 
 
 ## Support
