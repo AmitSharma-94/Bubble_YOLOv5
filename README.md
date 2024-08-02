@@ -80,6 +80,7 @@ Figure 1, presents the overview working flow of the generating automatic labelin
 The experiment deploys Python 3.8.10 and torch 1.9.0+cu102 deep learning framework for YOLOv5 model training and testing on a system with an Intel(R) Xeon (R) W-2155 CPU @ 3.30GHz, 64-bit with 128GB installed RAM, NVIDIA Quadro RTX 6000 24Gb GPU graphics card in Windows 11 operating system with VS Code version 1.89 as source-code editor. The figure below provides a visual representation of the workflow for selecting the best-trained YOLOv5 model for the bubble dataset.
 ![alt text](image-3.png)
 The ascertained results showed that the pre-trained models performed slightly better than the models trained from scratch for all three configurations of YOLOv5s, YOLOv5m, and YOLOv5x with the difference of metrics between 1.5-3%. Therefore, it is better to use the pre-trained model configurations, as transfer learning is faster and more efficient although bubbles were not part of the training data in the COCO dataset.
+The table below provides the information regarding model summary for YOLOv5 (s, m, x) pre-trained models.
 
 | Model | Best Epoch | Time (hours) | Layers | Parameters | GFLOPs |
 |---|---|---|---|---|---|
@@ -87,7 +88,10 @@ The ascertained results showed that the pre-trained models performed slightly be
 | YOLOv5m-seg.pt | 258 | 10.11 | 220 | 21.65 | 69.8 |
 | YOLOv5x-seg.pt | 271 | 17.88 | 330 | 88.24 | 264 |
 
-
+![alt text](image-4.png)
+YOLOv5 model training result, the above figure shows the qualitative results for training and validation losses (Y-axis) for the YOLOv5 (s, m, x) pre-trained models for 300 epochs (X-axis), during training all three models achieved the best training results before 300 epochs. 
+![alt text](image-5.png)
+Figure 9: A graphical representation of the YOLOv5 model evaluation on validation dataset, the figure shows the results for Precision, Recall, mAP50, and mAP50-95 (Y-axis) for both bounding box and mask for the YOLOv5 (s, m, x) models with best epoch (X-axis) respectively.
 ## Support
 For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
 
