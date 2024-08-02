@@ -62,9 +62,9 @@ Depending on what you are making, it can be a good idea to include screenshots o
 
 ## Installation
 It is imperative to get oneself familiar with YOLOv5 Docs for full documentation on training, testing and deployment. The below provided steps for quickstart examples:
-git clone https://github.com/ultralytics/yolov5  # clone
-cd yolov5
-pip install -r requirements.txt  # install
+1. git clone https://github.com/ultralytics/yolov5  # clone
+2. cd yolov5
+3. pip install -r requirements.txt  # install
 
 
 
