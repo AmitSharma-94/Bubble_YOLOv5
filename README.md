@@ -89,9 +89,9 @@ The ascertained results showed that the pre-trained models performed slightly be
 
 | Model | Best Epoch | Time (hours) | Layers | Parameters | GFLOPs |
 |---|---|---|---|---|---|
-| YOLOv5s-seg.pt | Cell 1-2 | Cell 1-3 | Cell 1-4 | Cell 1-5 | Cell 1-6 |
-| YOLOv5m-seg.pt | Cell 2-2 | Cell 2-3 | Cell 2-4 | Cell 2-5 | Cell 2-6 |
-| YOLOv5x-seg.pt | Cell 3-2 | Cell 3-3 | Cell 3-4 | Cell 3-5 | Cell 3-6 |
+| YOLOv5s-seg.pt | 264 | 7.65 | 165 | 7.39 | 25.7 |
+| YOLOv5m-seg.pt | 258 | 10.11 | 220 | 21.65 | 69.8 |
+| YOLOv5x-seg.pt | 271 | 17.88 | 330 | 88.24 | 264 |
 
 
 ## Support
