@@ -61,14 +61,14 @@ Depending on what you are making, it can be a good idea to include screenshots o
 ![alt text](image.png)
 
 ## Installation
-It is imperative to get oneself familiar with YOLOv5 Docs for full documentation on training, testing and deployment. The below provided steps for quickstart examples:\\
-Step (i):
+It is imperative to get oneself familiar with YOLOv5 Docs for full documentation on training, testing and deployment. The below provided steps for quickstart examples:
+
 1. git clone https://github.com/ultralytics/yolov5  # clone
 2. cd yolov5
 3. pip install -r requirements.txt  # install
 
-Step (ii):
-Follow the command file: yolov5_bubble/command/command.txt, for training, validation, testing of the Yolov5 segementation models (s,m,x).
+
+After successful installation of the above GitHub repository at your local system, follow the command file: yolov5_bubble/command/command.txt, for training, validation, testing of the Yolov5 segementation models (s,m,x).
 
 
 
