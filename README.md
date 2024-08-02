@@ -91,7 +91,16 @@ The table below provides the information regarding model summary for YOLOv5 (s, 
 ![alt text](image-4.png)
 YOLOv5 model training result, the above figure shows the qualitative results for training and validation losses (Y-axis) for the YOLOv5 (s, m, x) pre-trained models for 300 epochs (X-axis), during training all three models achieved the best training results before 300 epochs. 
 ![alt text](image-5.png)
-Figure 9: A graphical representation of the YOLOv5 model evaluation on validation dataset, the figure shows the results for Precision, Recall, mAP50, and mAP50-95 (Y-axis) for both bounding box and mask for the YOLOv5 (s, m, x) models with best epoch (X-axis) respectively.
+A graphical representation of the YOLOv5 model evaluation on validation dataset, the figure shows the results for Precision, Recall, mAP50, and mAP50-95 (Y-axis) for both bounding box and mask for the YOLOv5 (s, m, x) models with best epoch (X-axis) respectively.
+
+## Results
+
+| Model          | Box_Precision | Box_Recall | Box_mAP50 | Box_mAP50-95 | Mask_Precision | Mask_Recall | Mask_mAP50 | Mask_mAP50-95 |
+| -------------- | -------------- | ---------- | ---------- | -------------- | -------------- | ---------- | ---------- | -------------- |
+| YOLOv5s-seg.pt |           0.986 |        0.973 |       0.988 |          0.848 |            0.976 |         0.962 |        0.98  |           0.738 |
+| YOLOv5m-seg.pt |           0.987 |        0.977 |       0.989 |          0.856 |            0.977 |         0.963 |        0.982 |           0.742 |
+| YOLOv5x-seg.pt |           0.986 |        0.979 |       0.989 |          0.856 |            0.978 |         0.967 |        0.982 |           0.743 |
+
 ## Support
 For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
 
