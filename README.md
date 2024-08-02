@@ -76,6 +76,15 @@ Figure 1, presents the overview working flow of the generating automatic labelin
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 
+## Training Setup
+The experiment deploys Python 3.8.10 and torch 1.9.0+cu102 deep learning framework for YOLOv5 model training and testing on a system with an Intel(R) Xeon (R) W-2155 CPU @ 3.30GHz, 64-bit with 128GB installed RAM, NVIDIA Quadro RTX 6000 24Gb GPU graphics card in Windows 11 operating system with VS Code version 1.89 as source-code editor. The figure below provides a visual representation of the workflow for selecting the best-trained YOLOv5 model for the bubble dataset.
+![alt text](image-3.png)
+The ascertained results showed that the pre-trained models performed slightly better than the models trained from scratch for all three configurations of YOLOv5s, YOLOv5m, and YOLOv5x with the difference of metrics between 1.5-3%. Therefore, it is better to use the pre-trained model configurations, as transfer learning is faster and more efficient although bubbles were not part of the training data in COCO.
+
+Model	Best Epoch	Time (hours)	Layers	Parameters (M)	GFLOPs
+YOLOv5s-seg.pt	264	7.65	165	7.39	25.7
+YOLOv5m-seg.pt	258	10.11	220	21.65	69.8
+YOLOv5x-seg.pt	271	17.88	330	88.24	264
 
 
 
