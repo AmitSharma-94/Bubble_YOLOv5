@@ -63,9 +63,9 @@ The figure presents a qualitative comparison of the detection and segmentation c
 ## Installation
 It is imperative to get oneself familiar with YOLOv5 Docs for full documentation on training, testing and deployment. The below provided steps for quickstart examples:
 
-1. git clone https://github.com/ultralytics/yolov5  # clone
-2. cd yolov5
-3. pip install -r requirements.txt  # install
+1. git clone repository
+2. pip install -r requirements.txt  # install
+3. cd yolov5/segment 
 
 
 ## Usage
