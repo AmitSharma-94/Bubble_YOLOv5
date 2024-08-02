@@ -87,12 +87,13 @@ The ascertained results showed that the pre-trained models performed slightly be
 | YOLOv5m-seg.pt  | Content Cell  |
 | YOLOv5x-seg.pt  |
 
+| Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6 |
+|---|---|---|---|---|---|
+| Cell 1-1 | Cell 1-2 | Cell 1-3 | Cell 1-4 | Cell 1-5 | Cell 1-6 |
+| Cell 2-1 | Cell 2-2 | Cell 2-3 | Cell 2-4 | Cell 2-5 | Cell 2-6 |
+| Cell 3-1 | Cell 3-2 | Cell 3-3 | Cell 3-4 | Cell 3-5 | Cell 3-6 |
+| Cell 4-1 | Cell 4-2 | Cell 4-3 | Cell 4-4 | Cell 4-5 | Cell 4-6 |
 
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 ## Support
 For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
