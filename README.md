@@ -49,6 +49,7 @@ The figure presents a qualitative comparison of the detection and segmentation c
 
 ![alt text](image.png)
 ![alt text](B60_yolov5-ezgif.com-video-to-gif-converter.gif)
+![alt text](<Nr1_yolov5-ezgif.com-video-to-gif-converter (2).gif>)
 
 ## Installation
 It is imperative to get oneself familiar with Ultralytics YOLOv5 Docs [2] for full documentation on training, testing and deployment. The below provided steps for quickstart examples:
