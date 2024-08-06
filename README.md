@@ -60,7 +60,7 @@ YOLOv5 model evaluation on the test dataset, the table shows the quantitative re
 For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
 
 ## Authors and acknowledgment
-I am eternally greatful to Thomas Echterhof, Moritz Eickhoff, Christian Wuppermann, and Lilly Schulte at Department for Industrial Furnace & Heat Engineering, RWTH Aachen University, for their constant support and review of the scientific work for this project.
+I am eternally greatful to Thomas Echterhof, Moritz Eickhoff, and Christian Wuppermann at Department for Industrial Furnace & Heat Engineering, RWTH Aachen University, for their constant support and review of the scientific work for this project. Special acknowledgement to Lilly Schulte for helping with setup of this GitLab repository.
 
 ## License
 For open source projects, say how it is licensed.
