@@ -10,7 +10,7 @@ Interaction between multiple phases especially liquid-gas is one of the most com
 ## Visuals
 The figure presents a qualitative comparison of the detection and segmentation capabilities of three YOLOv5 models (s, m, and x) on a test dataset containing images with small bubbles. The first column displays the raw images. The subsequent columns show the results obtained using YOLOv5s, YOLOv5m, and YOLOv5x, respectively.
 
-![alt text](image.png)
+![alt text](pred1.png)
 ![alt text](B60_yolov5-ezgif.com-video-to-gif-converter.gif)
 ![alt text](<Nr1_yolov5-ezgif.com-video-to-gif-converter (2).gif>)
 
