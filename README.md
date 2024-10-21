@@ -57,13 +57,13 @@ YOLOv5 model evaluation on the test dataset, the table shows the quantitative re
 | YOLOv5x-seg.pt |           0.986 |        0.979 |       0.989 |          0.856 |            0.978 |         0.967 |        0.982 |           0.743 |
 
 %## Support
-For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
+%For enquiry related to the project, please contact: Amit Sharma (sharma@iob.rwth-aachen.de), Doctoral Researcher, RWTH Aachen University, Germany.
 
 %## Authors and acknowledgment
-I am eternally greatful to Thomas Echterhof, Moritz Eickhoff, and Christian Wuppermann at Department for Industrial Furnace & Heat Engineering, RWTH Aachen University, for their constant support and review of the scientific work for this project. Special acknowledgement to Lilly Schulte for helping with setup of this GitLab repository.
+%I am eternally greatful to Thomas Echterhof, Moritz Eickhoff, and Christian Wuppermann at Department for Industrial Furnace & Heat Engineering, RWTH Aachen %University, for their constant support and review of the scientific work for this project. Special acknowledgement to Lilly Schulte for helping with setup of %this GitLab repository.
 
 %## License
-For open source projects, say how it is licensed.
+%For open source projects, say how it is licensed.
 
 ## References
 [1] Haas, Tim and Schubert, Christian and Eickhoff, Moritz and Pfeifer, Herbert. BubCNN: Bubble detection using Faster RCNN and shape regression network.     Chemical Engineering Science, 2020.
